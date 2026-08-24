@@ -226,3 +226,76 @@ form button {
   display:none;
 }
 
+.uzman-bslk{
+  text-align:center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.uzmanlar {
+   display: flex;
+   flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+
+  padding:0px 10px;
+width:100%;
+box-sizing:border-box;
+
+}
+
+
+
+
+.uzman-kart {
+
+  background-color: #fae1e1;
+  border: 2px solid #f7bdbd;
+  border-radius: 10px;
+  padding: 45px;
+  width:350px;
+ 
+  box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+} 
+
+.uzman-kart:hover {
+  transform: translateY(8px);
+}
+
+.uzman-kart .uzman-bilgi {
+  text-align: center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  width: 250px;
+ 
+}
+
+
+
+.uzman-foto {
+  width:250px;
+  height:350px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+
+
+@media screen and (min-width:768px){
+
+  .uzmanlar > div{
+     width:48%;
+  } 
+}
+@media screen and (min-width:1200px){
+  .uzmanlar > div{
+     width:23%;
+  }
+}
+
+
