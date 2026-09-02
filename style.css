@@ -15,6 +15,7 @@ body {
   font-weight: 700;
   font-style: normal;
 }
+
 .orta-el-yazi {
   font-family: "Uncial Antiqua", system-ui;
 
@@ -31,7 +32,7 @@ body {
   border: 2px solid #f7e6e6;
   border-radius: 100px;
   padding: 20px;
-  width:100%;
+  width: 100%;
   text-align: center;
 
   box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
@@ -41,13 +42,15 @@ body {
 .hizmet-kart:hover {
   transform: translateY(8px);
 }
+
 #Hizmetlerimiz {
   display: flex;
 
   flex-wrap: wrap;
   gap: 30px;
- 
+
 }
+
 .wp {
   position: fixed;
   bottom: 20px;
@@ -56,6 +59,7 @@ body {
   width: 60px;
   height: 60px;
 }
+
 .wp img {
   width: 55px;
   height: 55px;
@@ -85,6 +89,7 @@ body {
   border-radius: 2px;
   opacity: 0.9;
 }
+
 .yan-ikon {
   position: fixed;
   top: 0;
@@ -92,16 +97,18 @@ body {
   width: 300px;
   height: 100vh;
   background-image: url("assets/img.pembe-kare.png");
-   
+
   box-shadow: 5px0 15px rgba(142, 36, 170, 015);
   z-index: 999;
   padding: 80px 30px 30px 30px;
   transform: translateX(-100%);
   transition: transform 0.4s ease;
 }
-#menu-kont:checked ~ .yan-ikon {
+
+#menu-kont:checked~.yan-ikon {
   transform: translateX(0);
 }
+
 #menu-kont {
   display: none;
 }
@@ -119,20 +126,23 @@ body {
 .yorum {
   background-color: #effaf8;
   border-radius: 10px;
-margin: 10px;
+  margin: 10px;
   padding: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 
   text-align: left;
-  
+
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
 .yorum:hover {
   transform: translateX(8px);
 }
-.menu a{
+
+.menu a {
   color: #f7bdbd;
 }
+
 .giris-yap {
   position: fixed;
   top: 20px;
@@ -144,11 +154,31 @@ margin: 10px;
   cursor: pointer;
   z-index: 1000;
 }
+
 .giris-yap a {
   text-decoration: none;
   color: #f7bdbd;
-  
 }
+
+.kayit-ol {
+  position: fixed;
+  top: 20px;
+  right: 130px;
+  padding: 10px 20px;
+  background-color: #fae1e1;
+  border: 2px solid #f7bdbd;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.kayit-ol a {
+  text-decoration: none;
+  color: #f7bdbd;
+}
+
+
+
 .blur-efect {
   position: fixed;
   top: 0;
@@ -159,7 +189,10 @@ margin: 10px;
   backdrop-filter: blur(5px);
   z-index: 999;
   opacity: 0;
+  pointer-events: none;
 }
+
+
 
 .form-kutusu {
   position: fixed;
@@ -172,13 +205,25 @@ margin: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   z-index: 1000;
 }
-.form-ekrani {
-opacity: 01;
-display: none;
 
- 
+.form-kutusu-kayit {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
 }
 
+
+
+.form-ekrani {
+  opacity: 01;
+  display: none;
+}
 
 .form-ekrani .kapat-btn {
   position: absolute;
@@ -186,16 +231,26 @@ display: none;
   right: 10px;
   font-size: 20px;
 }
-.form-ekrani .form-kutusu {
-  display: flex;
-  
+
+.form-ekrani-kayit {
+  opacity: 01;
+  display: none;
 }
+
+.form-ekrani-kayit .kapat-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+}
+
+
 
 
 .form-ekrani .form-kutusu {
   padding: 20px 50px;
   background-image: url("assets/img.pembe-kare.png");
- display: flex;
+  display: flex;
   flex-direction: column;
   gap: 10px;
   text-align: center;
@@ -205,9 +260,32 @@ display: none;
   display: flex;
   flex-direction: column;
   gap: 10px;
-
 }
+
 .form-kutusu a {
+  color: #9aa7f5;
+  text-decoration: none;
+}
+
+
+
+
+.form-ekrani-kayit .form-kutusu-kayit {
+  padding: 20px 50px;
+  background-image: url("assets/img.pembe-kare.png");
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.form-kutusu-kayit .form-icerik {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-kutusu-kayit a {
   color: #9aa7f5;
   text-decoration: none;
 }
@@ -222,12 +300,10 @@ form button {
 }
 
 
-.form-kutusu-kayit{
-  display:none;
-}
 
-.uzman-bslk{
-  text-align:center;
+
+.uzman-bslk {
+  text-align: center;
   font-family: "Fascinate Inline", system-ui;
   font-weight: 400;
   font-style: normal;
@@ -235,19 +311,14 @@ form button {
 
 
 .uzmanlar {
-   display: flex;
-   flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 20px;
-
-  padding:0px 10px;
-width:100%;
-box-sizing:border-box;
-
+  padding: 0px 10px;
+  width: 100%;
+  box-sizing: border-box;
 }
-
-
-
 
 .uzman-kart {
 
@@ -255,47 +326,48 @@ box-sizing:border-box;
   border: 2px solid #f7bdbd;
   border-radius: 10px;
   padding: 45px;
-  width:350px;
- 
+  width: 350px;
   box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-
-} 
+}
 
 .uzman-kart:hover {
   transform: translateY(8px);
 }
 
-.uzman-kart .uzman-bilgi {
+.uzman-kart .uzman-isim {
   text-align: center;
   font-family: "Fascinate Inline", system-ui;
   font-weight: 400;
   font-style: normal;
   width: 250px;
- 
+
+}
+
+.uzman-kart .uzman-bilgi{
+  text-align: center;
 }
 
 
 
 .uzman-foto {
-  width:250px;
-  height:350px;
-  border-radius:10px;
-  object-fit:cover;
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
 }
 
 
 
-@media screen and (min-width:768px){
+@media screen and (min-width:768px) {
 
-  .uzmanlar > div{
-     width:48%;
-  } 
-}
-@media screen and (min-width:1200px){
-  .uzmanlar > div{
-     width:23%;
+  .uzmanlar>div {
+    width: 48%;
   }
 }
 
-
+@media screen and (min-width:1200px) {
+  .uzmanlar>div {
+    width: 23%;
+  }
+}
