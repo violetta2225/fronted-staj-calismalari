@@ -1,0 +1,339 @@
+body {
+  background-color: #fccccc;
+}
+
+.el-yazı {
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+.alt-kalin-yazi {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.orta-el-yazi {
+  font-family: "Uncial Antiqua", system-ui;
+
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.hizmet-kart {
+  background-color: #fae1e1;
+
+  border: 2px solid #f7e6e6;
+  border-radius: 100px;
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hizmet-kart:hover {
+  transform: translateY(8px);
+}
+
+#Hizmetlerimiz {
+  display: flex;
+
+  flex-wrap: wrap;
+  gap: 30px;
+
+}
+
+.wp {
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+}
+
+.wp img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+
+.menu-tetik {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2px;
+}
+
+
+.cizgi {
+  width: 30px;
+  height: 10px;
+  background-color: #fae1e1;
+  border: 1px solid #f7bdbd;
+  border-radius: 2px;
+  opacity: 0.9;
+}
+
+.yan-ikon {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  background-image: url("assets/img.pembe-kare.png");
+
+  box-shadow: 5px0 15px rgba(142, 36, 170, 015);
+  z-index: 999;
+  padding: 80px 30px 30px 30px;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+}
+
+#menu-kont:checked~.yan-ikon {
+  transform: translateX(0);
+}
+
+#menu-kont {
+  display: none;
+}
+
+
+
+#Musterilerimizin-Yorumlari {
+  justify-content: center;
+
+  gap: 30px;
+
+  text-align: left;
+}
+
+.yorum {
+  background-color: #effaf8;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  text-align: left;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.yorum:hover {
+  transform: translateX(8px);
+}
+
+.yorum-form{
+    display: flex;
+    flex-direction: column;
+  border: 1px solid #f7bdbd;
+
+}
+
+.yorum-gonder{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #f7bdbd;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.menu a {
+  color: #f7bdbd;
+}
+
+.urun-bslk {
+  text-align: center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.urunler {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 0px 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.urun-kart {
+
+  background-color: #fae1e1;
+  border: 2px solid #f7bdbd;
+  border-radius: 10px;
+  padding: 45px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.urun-kart:hover {
+  transform: translateY(8px);
+}
+
+.urun-kart .urun-isim {
+  text-align: center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  width: 250px;
+
+}
+
+.urun-kart .urun-bilgi{
+  text-align: center;
+}
+
+
+
+.urun-foto {
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.arti{
+     width: 55px;
+  height: 55px;
+  border-radius: 50px;
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+}
+
+.artii{
+   width: 55px;
+  height: 55px;
+color: #fff;
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 0px;
+}
+
+.profil{
+  border-radius: 50px;
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  top: 20px;
+  z-index: 9999;
+  width: 60px;
+    height: 60px;
+ 
+}
+
+.canta{
+  border-radius: 50px;
+  position: fixed;
+  bottom: 50px;
+  right: 100px;
+  top: 20px;
+  z-index: 9999;
+  width: 60px;
+    height: 60px;
+ 
+}
+
+
+
+.uzman-bslk {
+  text-align: center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.uzmanlar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 0px 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.uzman-kart {
+
+  background-color: #fae1e1;
+  border: 2px solid #f7bdbd;
+  border-radius: 10px;
+  padding: 45px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(142, 36, 170, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.uzman-kart:hover {
+  transform: translateY(8px);
+}
+
+.uzman-kart .uzman-isim {
+  text-align: center;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  width: 250px;
+
+}
+
+.uzman-kart .uzman-bilgi{
+  text-align: center;
+}
+
+
+
+.uzman-foto {
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+
+
+
+@media screen and (min-width:768px) {
+
+  .uzmanlar>div {
+    width: 45%;
+  }
+}
+
+@media screen and (min-width:1200px) {
+  .uzmanlar>div {
+    width: 20%;
+  }
+}

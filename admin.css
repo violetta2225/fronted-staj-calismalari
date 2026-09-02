@@ -1,0 +1,69 @@
+body {
+  background-color: #fccccc;
+}
+
+.el-yazı {
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+.alt-kalin-yazi {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.orta-el-yazi {
+  font-family: "Uncial Antiqua", system-ui;
+
+  font-style: normal;
+}
+
+.arti{
+     width: 55px;
+  height: 55px;
+  border-radius: 50px;
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+}
+
+.artii{
+   width: 55px;
+  height: 55px;
+color: #fff;
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 0px;
+}
+
+.randevular{
+    position: fixed;
+    display: flex;
+ gap: 20px;
+   
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.kutucuk{
+    font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #000;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #f7e6e6;
+}
